@@ -1,0 +1,26 @@
+.box {
+  float: left;
+  padding: 1%;
+  border: solid 5px;
+  background-image: linear-gradient(rgb(216, 189, 100), rgb(96, 81, 55));
+  width: 28.5%;
+  margin: 1%;
+  color: black;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-radius: 12px;
+}
+
+.box:hover {
+  background-image: linear-gradient(rgb(228, 201, 112), rgb(111, 94, 66));
+  cursor: pointer;
+}
+
+.box:hover p {
+  color: rgb(75, 0, 0);
+}
+
+.box-group {
+  padding: 10px;
+  width: 100%;
+  overflow: auto;
+}
